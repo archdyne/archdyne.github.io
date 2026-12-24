@@ -7,55 +7,38 @@ import Logo from "@/components/Logo.astro";
 import { markdownify } from "@/lib/utils/textConverter";
 import type { Menu, SocialType } from "@/types";
 
-const { footer_primary, footer_col_1_title } = menu as Menu;
+const { main: sectionLinks } = menu as Menu;
 const { main: socialLinks } = social as SocialType;
 ---
 
-<footer class="section pb-0 relative overflow-hidden">
-  <div class="container pb-10">
-    <div class="flex lg:justify-between flex-wrap gap-x-10 gap-y-10">
-      <!-- Column 1 - Logo & Contact -->
-      <div class="max-w-95 mb-20 text-lg text-text">
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
         <Logo />
-        <p class="mt-6">{config.params.footer_tagline}</p>
-        <a
-          class="link mt-6 inline-block underline"
-          href={`mailto:${config.params.footer_email}`}
-          >{config.params.footer_email}</a
-        >
+        <p class="footer-tagline">{config.params.footer_tagline}</p>
       </div>
-      <!-- Column 2 - Primary -->
-      <div>
-        <h3 class="footer-label">{footer_col_1_title}</h3>
-        <ul>
-          {
-            footer_primary?.map((item) => (
-              <li class="mb-5">
-                <a href={item.url} class="footer-link">
-                  {item.name}
-                </a>
-              </li>
-            ))
-          }
+      <nav aria-label="Footer sections">
+        <ul class="footer-section-links">
+          {sectionLinks.map((item) => (
+            <li><a href={item.url}>{item.name}</a></li>
+          ))}
         </ul>
+      </nav>
+
+      <hr class="footer-divider" />
+
+      <div class="footer-contact-links">
+        <a href={`mailto:${config.params.footer_email}`} aria-label="Email Ateek">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 5.5A2.5 2.5 0 0 1 5 3h10a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 15 17H5a2.5 2.5 0 0 1-2.5-2.5zm1.8-.4 5.7 4.4 5.7-4.4a.7.7 0 0 0-.7-.3H5a.7.7 0 0 0-.7.3m11.4 1.8-5.2 4a.8.8 0 0 1-1 0l-5.2-4v7.6c0 .4.3.7.7.7h10c.4 0 .7-.3.7-.7z"/></svg>
+          <span>{config.params.footer_email}</span>
+        </a>
+        <Social className="footer-social-links" source={socialLinks} />
       </div>
-    </div>
-  </div>
-  <!-- Bottom Area -->
-  <hr
-    class="h-px bg-linear-to-r from-transparent from-25% via-white/50 to-75% to-transparent border-0"
-  />
-  <div class="container py-7">
-    <div
-      class="flex justify-between lg:items-center flex-col lg:flex-row gap-y-6 w-full"
-    >
       <p
-        class="text-base text-text"
+        class="footer-copyright"
         set:html={markdownify(config.params.copyright)}
       />
-
-      <Social className="social-icons lg:ml-auto" source={socialLinks} />
     </div>
   </div>
-
 </footer>

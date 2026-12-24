@@ -58,6 +58,14 @@
   @apply size-5;
 }
 
+.footer-social-links {
+  @apply flex flex-col gap-4;
+}
+
+.footer-social-links a {
+  @apply text-text hover:text-primary transition-colors duration-200 underline underline-offset-4;
+}
+
 /* Highlight */
 .hasHighlight strong {
   @apply text-primary;

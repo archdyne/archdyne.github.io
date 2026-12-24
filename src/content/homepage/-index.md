@@ -149,6 +149,6 @@ contact:
   text: "Have a question, a support opportunity, or just want to talk tech? My inbox is open."
   email: "currenthacking@duck.com"
   linkedin: "https://linkedin.com/in/ateek-rahman-aadi786"
-  github: "https://github.com/techh786"
+  github: "https://github.com/archdyne"
   location: "Noida, Uttar Pradesh, India"
 ---
