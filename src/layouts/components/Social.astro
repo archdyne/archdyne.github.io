@@ -1,0 +1,27 @@
+---
+const { source, className } = Astro.props;
+
+export interface ISocial {
+  name: string;
+  icon: string;
+  link: string;
+}
+---
+
+<ul class={className}>
+  {
+    source.map((social: ISocial) => (
+      <li>
+        <a
+          aria-label={social.name}
+          href={social.link}
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+        >
+          <span class="sr-only">{social.name}</span>
+          <span aria-hidden="true">{social.name.slice(0, 1)}</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>
