@@ -1,14 +1,14 @@
 {
   "site": {
-    "title": "Automark",
-    "base_url": "https://automark-astro.vercel.app",
+    "title": "Ateek Rahman \u2014 IT Support Engineer & Aspiring DevOps Engineer",
+    "base_url": "https://archdyne.github.io",
     "base_path": "/",
     "trailing_slash": false,
-    "favicon": "/images/favicon.png",
-    "logo": "/images/logo.svg",
+    "favicon": "/favicon.svg",
+    "logo": "",
     "logo_width": "160",
     "logo_height": "45",
-    "logo_text": "Automark"
+    "logo_text": "Ateek Rahman"
   },
   "settings": {
     "sticky_header": true
@@ -17,19 +17,18 @@
     "contact_form_action": "#",
     "checklist_form_action": "#",
     "apply_form_action": "#",
-    "copyright": "Copyright &copy; 2026 <strong><a target=\"_blank\" href=\"https://themefisher.com/\">Themefisher</a></strong> All Rights Reserved &bull; Distributed by <strong><a target=\"_blank\" href=\"https://themewagon.com/\">ThemeWagon</a></strong>",
-    "footer_tagline": "Empowering Marketing businesses through intelligent automation.",
-    "footer_email": "contact@Automark.com",
-    "footer_phone": "(+1) 165-320-0102"
+    "copyright": "Ateek Rahman \u00a9 2026",
+    "footer_tagline": "Technology. Creativity. Continuous Learning.",
+    "footer_email": "currenthacking@duck.com"
   },
   "navigation_button": {
     "enable": true,
-    "label": "Get This Template",
-    "link": "https://themefisher.com/products/automark-astro?aff=utm_source=themewagon&utm_medium=automark-template&utm_campaign=theme-download"
+    "label": "Let's talk",
+    "link": "/#contact"
   },
   "metadata": {
-    "meta_author": "Automark",
-    "meta_image": "/images/og-image.png",
-    "meta_description": "The all-in-one marketing and sales automation platform"
+    "meta_author": "Ateek Rahman",
+    "meta_image": "/og-image.svg",
+    "meta_description": "Ateek Rahman is an IT Support Engineer aspiring to DevOps Engineer roles. Explore his hands-on work in Linux, Windows, networking, and DevOps learning."
   }
 }

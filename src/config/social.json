@@ -1,14 +1,19 @@
 {
   "main": [
     {
-      "name": "instagram",
-      "icon": "FaInstagram",
-      "link": "https://www.instagram.com/"
+      "name": "LinkedIn",
+      "icon": "LinkedIn",
+      "link": "https://linkedin.com/in/ateek-rahman-aadi786"
     },
     {
-      "name": "youtube",
-      "icon": "FaYoutube",
-      "link": "https://www.youtube.com/"
+      "name": "GitHub · techh786",
+      "icon": "GitHub",
+      "link": "https://github.com/techh786"
+    },
+    {
+      "name": "GitHub · archdyne",
+      "icon": "GitHub",
+      "link": "https://github.com/archdyne"
     }
   ]
 }

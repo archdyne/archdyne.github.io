@@ -1,0 +1,125 @@
+---
+---
+
+<div
+  data-gsap-video-showcase
+  class="terminal-card relative w-full max-w-5xl mx-auto rounded-3xl border border-border bg-light overflow-hidden"
+>
+  <div class="terminal-titlebar flex items-center justify-between px-5 py-4 border-b border-white/10 bg-white/[0.03]">
+    <div class="flex items-center gap-2" aria-hidden="true">
+      <span class="terminal-dot size-3 rounded-full" style="--dot-color: #FF5F57"></span>
+      <span class="terminal-dot size-3 rounded-full" style="--dot-color: #FEBC2E"></span>
+      <span class="terminal-dot size-3 rounded-full" style="--dot-color: #28C840"></span>
+    </div>
+    <span class="terminal-meta text-xs sm:text-sm">ateek@portfolio ~</span>
+    <span class="terminal-meta text-xs sm:text-sm">bash</span>
+  </div>
+
+  <div class="terminal-content p-5 sm:p-8 min-h-72 sm:min-h-96 text-sm sm:text-base">
+    <div data-terminal-lines class="terminal-groups">
+      <div class="terminal-group">
+        <div class="terminal-command"><span class="terminal-user">ateek@portfolio</span><span class="terminal-path">:~</span><span class="terminal-prompt">$ </span><span data-command="whoami">whoami</span></div>
+        <div data-output class="terminal-output">ateek-rahman</div>
+      </div>
+      <div class="terminal-group">
+        <div class="terminal-command"><span class="terminal-user">ateek@portfolio</span><span class="terminal-path">:~</span><span class="terminal-prompt">$ </span><span data-command="role --current">role --current</span></div>
+        <div data-output class="terminal-output">IT Support Engineer</div>
+      </div>
+      <div class="terminal-group">
+        <div class="terminal-command"><span class="terminal-user">ateek@portfolio</span><span class="terminal-path">:~</span><span class="terminal-prompt">$ </span><span data-command="ls ./focus">ls ./focus</span></div>
+        <div data-output class="terminal-output terminal-blue">linux&nbsp;&nbsp;windows&nbsp;&nbsp;networking</div>
+      </div>
+      <div class="terminal-group">
+        <div class="terminal-command"><span class="terminal-user">ateek@portfolio</span><span class="terminal-path">:~</span><span class="terminal-prompt">$ </span><span data-command="systemctl status reliability">systemctl status reliability</span></div>
+        <div data-output class="terminal-output terminal-green">● active · always learning</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="terminal-footer flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 px-5 py-4 border-t border-white/10 text-xs sm:text-sm">
+    <span>Noida, India</span>
+    <span>Support · Systems · Networks</span>
+  </div>
+</div>
+
+<style>
+  .terminal-card {
+    font-family: var(--font-terminal), monospace;
+  }
+
+  .terminal-dot {
+    background-color: var(--dot-color);
+  }
+
+  .terminal-meta,
+  .terminal-footer {
+    color: #9A97A0;
+  }
+
+  .terminal-group {
+    margin-bottom: 20px;
+  }
+
+  .terminal-command {
+    color: #E5E5E5;
+    overflow-wrap: anywhere;
+  }
+
+  .terminal-user {
+    color: #7EE787;
+  }
+
+  .terminal-path,
+  .terminal-blue {
+    color: #79C0FF;
+  }
+
+  .terminal-prompt,
+  .terminal-command [data-command] {
+    color: #E5E5E5;
+  }
+
+  .terminal-output {
+    margin-top: 4px;
+    color: #FFFFFF;
+    overflow-wrap: anywhere;
+  }
+
+  .terminal-green {
+    color: #7EE787;
+  }
+</style>
+
+<script>
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const commands = ["whoami", "role --current", "ls ./focus", "systemctl status reliability"];
+  const targets = Array.from(document.querySelectorAll("[data-command]"));
+
+  if (reduceMotion) {
+    targets.forEach((target, index) => {
+      target.textContent = commands[index];
+    });
+  } else {
+    targets.forEach((target) => { target.textContent = ""; });
+    let lineIndex = 0;
+    let charIndex = 0;
+
+    const typeNext = () => {
+      if (lineIndex >= targets.length) return;
+      const target = targets[lineIndex];
+      const command = commands[lineIndex];
+
+      if (charIndex <= command.length) {
+        target.textContent = command.slice(0, charIndex);
+        charIndex += 1;
+        window.setTimeout(typeNext, 38);
+      } else {
+        lineIndex += 1;
+        charIndex = 0;
+        window.setTimeout(typeNext, 260);
+      }
+    };
+
+    typeNext();
+  }
+</script>

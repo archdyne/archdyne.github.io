@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#03010E"/>
+  <circle cx="1020" cy="120" r="260" fill="#937AFF" opacity="0.28"/>
+  <circle cx="110" cy="610" r="220" fill="#4D36D0" opacity="0.18"/>
+  <rect x="80" y="90" width="1040" height="450" rx="32" fill="#0B0C17" stroke="#937AFF" stroke-width="3"/>
+  <text x="130" y="235" fill="#937AFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="54" font-weight="700">Ateek Rahman</text>
+  <text x="130" y="305" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="600">IT Support Engineer</text>
+  <text x="130" y="365" fill="#DAD4DE" font-family="Inter, Arial, sans-serif" font-size="32">Aspiring DevOps Engineer</text>
+  <line x1="130" y1="420" x2="1070" y2="420" stroke="#202128" stroke-width="2"/>
+  <text x="130" y="465" fill="#817E84" font-family="Inter, Arial, sans-serif" font-size="24">Linux · Windows · Networking · Continuous Learning</text>
+</svg>

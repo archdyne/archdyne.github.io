@@ -1,9 +1,11 @@
 html {
-  @apply text-base-sm md:text-base;
+  font-size: 16px;
 }
 
 body {
-  @apply bg-body text-base  font-primary font-normal leading-relaxed text-text antialiased;
+  @apply bg-body font-primary font-normal text-text antialiased;
+  font-size: 17px;
+  line-height: 1.65;
 }
 
 h1,
@@ -17,17 +19,34 @@ h6 {
 
 h1,
 .h1 {
-  @apply text-h1-sm md:text-h1;
+  font-size: 36px;
+  line-height: 1.12;
 }
 
 h2,
 .h2 {
-  @apply text-h2-sm md:text-h2;
+  font-size: 30px;
+  line-height: 1.2;
 }
 
 h3,
 .h3 {
-  @apply text-h3-sm md:text-h3;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  h1,
+  .h1 { font-size: 56px; }
+  h2,
+  .h2 { font-size: 40px; }
+  h3,
+  .h3 { font-size: 22px; }
+  body { font-size: 17px; }
+}
+
+@media (max-width: 767px) {
+  body { font-size: 16px; }
 }
 
 h4,

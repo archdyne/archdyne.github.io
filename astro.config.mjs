@@ -52,7 +52,11 @@ export default defineConfig({
   image: { service: sharp(), dangerouslyProcessSVG: true },
   vite: { plugins: [tailwindcss()] },
   fonts: fontsConfig,
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.endsWith('/404') && !page.endsWith('/404/'),
+    }),
+  ],
   markdown: {
     processor: unified(),
     remarkPlugins: [remarkToc, [remarkCollapse, { test: "Table of contents" }]],

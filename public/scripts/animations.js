@@ -160,9 +160,25 @@ import { sporeCanvas } from "./particleCanvas.js";
   }
 
   function init() {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (reduceMotion) {
+      document.querySelectorAll("[data-gsap-video-showcase]").forEach((el) => {
+        el.style.transform = "none";
+        el.style.top = "0";
+      });
+      return;
+    }
+
+    if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") {
+      return;
+    }
+
     gsap.registerPlugin(ScrollTrigger);
-    // Init Lenis smooth scroll
-    new Lenis({ autoRaf: true });
+
+    if (typeof Lenis !== "undefined") {
+      new Lenis({ autoRaf: true, anchors: true, offset: -96 });
+    }
 
     heroVideo();
     updateTrustedPartners();

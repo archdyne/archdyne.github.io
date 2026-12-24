@@ -22,23 +22,40 @@ export interface Props {
 
 const { title, meta_title, description, image, noindex, canonical } =
   Astro.props;
+
+const pageTitle = plainify(meta_title ? meta_title : title ? title : config.site.title);
+const pageDescription = plainify(description ? description : config.metadata.meta_description);
+const canonicalUrl = canonical ? canonical : "https://archdyne.github.io/";
+const ogImageUrl = `${config.site.base_url}${image ? image : config.metadata.meta_image}`;
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Ateek Rahman",
+  jobTitle: "IT Support Engineer",
+  address: { "@type": "PostalAddress", addressLocality: "Noida", addressCountry: "India" },
+  url: "https://archdyne.github.io",
+  sameAs: [
+    "https://linkedin.com/in/ateek-rahman-aadi786",
+    "https://github.com/techh786",
+    "https://github.com/archdyne",
+  ],
+};
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <link rel="shortcut icon" href={config.site.favicon} />
-    <meta name="theme-name" content="automark-astro" />
-    <meta name="msapplication-TileColor" content="#000000" />
+    <meta name="msapplication-TileColor" content="#03010E" />
     <meta
       name="theme-color"
       media="(prefers-color-scheme: light)"
-      content="#fff"
+      content="#FFFFFF"
     />
     <meta
       name="theme-color"
       media="(prefers-color-scheme: dark)"
-      content="#000"
+      content="#03010E"
     />
     <meta name="generator" content={Astro.generator} />
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -54,65 +71,32 @@ const { title, meta_title, description, image, noindex, canonical } =
       name="viewport"
       content="width=device-width, initial-scale=1, maximum-scale=5"
     />
+    <meta name="google-site-verification" content="1L6IphFk2gnOPIhrd0Ub6ZtjNwcolWRlRJQWsFuO0o8" />
 
-    <title>
-      {plainify(meta_title ? meta_title : title ? title : config.site.title)}
-    </title>
-
-    {canonical && <link rel="canonical" href={canonical} item-prop="url" />}
+    <title>{pageTitle}</title>
+    <link rel="canonical" href={canonicalUrl} />
     {noindex && <meta name="robots" content="noindex,nofollow" />}
-    <meta
-      name="description"
-      content={plainify(
-        description ? description : config.metadata.meta_description,
-      )}
-    />
+    <meta name="description" content={pageDescription} />
 
     <!-- View Transitions removed to avoid conflicts with GSAP/Lenis/Swiper -->
 
     <meta name="author" content={config.metadata.meta_author} />
-    <meta
-      property="og:title"
-      content={plainify(
-        meta_title ? meta_title : title ? title : config.site.title,
-      )}
-    />
-    <meta
-      property="og:description"
-      content={plainify(
-        description ? description : config.metadata.meta_description,
-      )}
-    />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content={`${config.site.base_url}/${Astro.url.pathname.replace("/", "")}`}
-    />
-    <meta
-      name="twitter:title"
-      content={plainify(
-        meta_title ? meta_title : title ? title : config.site.title,
-      )}
-    />
-    <meta
-      name="twitter:description"
-      content={plainify(
-        description ? description : config.metadata.meta_description,
-      )}
-    />
-    <meta
-      property="og:image"
-      content={`${config.site.base_url}${
-        image ? image : config.metadata.meta_image
-      }`}
-    />
-    <meta
-      name="twitter:image"
-      content={`${config.site.base_url}${
-        image ? image : config.metadata.meta_image
-      }`}
-    />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Ateek Rahman Portfolio" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ateek Rahman — IT Support Engineer and aspiring DevOps Engineer" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="twitter:image:alt" content="Ateek Rahman — IT Support Engineer and aspiring DevOps Engineer" />
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 
     <!-- GSAP CDN -->
     <script
