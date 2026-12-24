@@ -1,0 +1,28 @@
+.btn {
+  @apply inline-block rounded-full px-8 py-3 font-normal capitalize transition cursor-pointer select-none;
+}
+
+.btn-sm {
+  @apply rounded-sm px-4 py-1.5 text-sm cursor-pointer select-none;
+}
+
+.btn-primary {
+  @apply text-white;
+  background: linear-gradient(
+    0deg,
+    var(--color-primary-light) 0%,
+    var(--color-primary) 100%
+  );
+
+  &:hover {
+    filter: brightness(1.08);
+    transition: all 0.3s ease;
+  }
+}
+.btn-outline-primary {
+  @apply border-[1.5px] border-primary text-primary;
+}
+
+.btn-outline {
+  @apply border-[1.5px] border-primary text-text-light hover:bg-primary-light hover:border-primary-light bg-transparent hover:text-white transition-all duration-300;
+}

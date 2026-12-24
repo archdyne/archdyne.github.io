@@ -1,0 +1,51 @@
+{
+  "main": [
+    {
+      "name": "About",
+      "url": "/#about"
+    },
+    {
+      "name": "Skills",
+      "url": "/#skills"
+    },
+    {
+      "name": "Experience",
+      "url": "/#experience"
+    },
+    {
+      "name": "Projects",
+      "url": "/#projects"
+    },
+    {
+      "name": "DevOps",
+      "url": "/#devops"
+    },
+    {
+      "name": "Contact",
+      "url": "/#contact"
+    }
+  ],
+  "footer_col_1_title": "Explore",
+  "footer_col_2_title": "",
+  "footer_col_3_title": "",
+  "footer_primary": [
+    {
+      "name": "About",
+      "url": "/#about"
+    },
+    {
+      "name": "Skills",
+      "url": "/#skills"
+    },
+    {
+      "name": "Projects",
+      "url": "/#projects"
+    },
+    {
+      "name": "Contact",
+      "url": "/#contact"
+    }
+  ],
+  "footer_resource": [],
+  "footer_legal": []
+}

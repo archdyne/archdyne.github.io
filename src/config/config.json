@@ -1,0 +1,34 @@
+{
+  "site": {
+    "title": "Ateek Rahman \u2014 IT Support Engineer & Aspiring DevOps Engineer",
+    "base_url": "https://archdyne.github.io",
+    "base_path": "/",
+    "trailing_slash": false,
+    "favicon": "/favicon.svg",
+    "logo": "",
+    "logo_width": "160",
+    "logo_height": "45",
+    "logo_text": "Ateek Rahman"
+  },
+  "settings": {
+    "sticky_header": true
+  },
+  "params": {
+    "contact_form_action": "#",
+    "checklist_form_action": "#",
+    "apply_form_action": "#",
+    "copyright": "Ateek Rahman \u00a9 2026",
+    "footer_tagline": "Technology. Creativity. Continuous Learning.",
+    "footer_email": "currenthacking@duck.com"
+  },
+  "navigation_button": {
+    "enable": true,
+    "label": "Let's talk",
+    "link": "/#contact"
+  },
+  "metadata": {
+    "meta_author": "Ateek Rahman",
+    "meta_image": "/og-image.svg",
+    "meta_description": "Ateek Rahman is an IT Support Engineer aspiring to DevOps Engineer roles. Explore his hands-on work in Linux, Windows, networking, and DevOps learning."
+  }
+}
