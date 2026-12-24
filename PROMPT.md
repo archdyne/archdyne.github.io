@@ -24,7 +24,7 @@ You are a senior web developer and UI designer. This workspace is the Automark t
 - Header button: `Let's talk` → `/#contact`.
 - Menu: About `/#about`, Skills `/#skills`, Experience `/#experience`, Projects `/#projects`, DevOps roadmap `/#devops`, Contact `/#contact`.
 - Set Lenis `anchors: true` with an offset for the fixed header. Close the mobile menu after a link is tapped.
-- `social.json`: LinkedIn https://linkedin.com/in/ateek-rahman-aadi786 and GitHub https://github.com/techh786
+- `social.json`: LinkedIn https://linkedin.com/in/ateek-rahman-aadi786 and GitHub https://github.com/archdyne
 - Favicon: a simple SVG "AR" monogram using the theme purple. Make a new 1200×630 OG image in the same style.
 - In `Base.astro`, keep this tag: `<meta name="google-site-verification" content="1L6IphFk2gnOPIhrd0Ub6ZtjNwcolWRlRJQWsFuO0o8" />`
 
