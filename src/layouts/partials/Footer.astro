@@ -39,6 +39,10 @@ const { main: socialLinks } = social as SocialType;
           }
         </ul>
       </div>
+      <div>
+        <h3 class="footer-label">Connect</h3>
+        <Social className="footer-social-links" source={socialLinks} />
+      </div>
     </div>
   </div>
   <!-- Bottom Area -->
@@ -54,7 +58,6 @@ const { main: socialLinks } = social as SocialType;
         set:html={markdownify(config.params.copyright)}
       />
 
-      <Social className="social-icons lg:ml-auto" source={socialLinks} />
     </div>
   </div>
 
